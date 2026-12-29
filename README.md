@@ -12,25 +12,25 @@ MS in Robotic Systems Development at Carnegie Mellon University (May 2028). Prev
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/svvetal/forge-assembly-rl"><img src="https://raw.githubusercontent.com/svvetal/forge-assembly-rl/HEAD/docs/skills.gif" alt="Robot arm inserting a peg, meshing a gear and threading a nut in simulation"></a>
+<a href="https://github.com/svvetal/forge-assembly-rl"><img src="https://raw.githubusercontent.com/svvetal/forge-assembly-rl/HEAD/docs/assembly.gif" alt="Simulated robot arm assembling a planetary gearbox"></a>
 <h3><a href="https://github.com/svvetal/forge-assembly-rl">Robotic assembly by touch</a></h3>
-PPO + LSTM policies in Isaac Lab that assemble by contact force. In simulation: <b>98%</b> peg insertion, <b>99%</b> gear meshing.
-<br><br>
 <a href="https://svvetal.github.io/forge-assembly-rl/">Project page</a>
+<br><br>
+PPO + LSTM policies in Isaac Lab that assemble by contact force. In simulation: <b>98%</b> peg insertion, <b>99%</b> gear meshing.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/svvetal/quadrotor-rl"><img src="https://raw.githubusercontent.com/svvetal/quadrotor-rl/HEAD/docs/gifs/swarm_figure8.gif" alt="100 simulated drones flying a figure-8, classical controller beside the learned policy"></a>
 <h3><a href="https://github.com/svvetal/quadrotor-rl">Adaptive quadrotor flight</a></h3>
-One policy flies simulated drones with unknown mass, motors and wind. Crash rate: <b>9.5%</b>, against 24.3% for the best classical controller.
-<br><br>
 <a href="https://svvetal.github.io/quadrotor-rl/">Project page</a>
+<br><br>
+One policy flies simulated drones with unknown mass, motors and wind. Crash rate: <b>9.5%</b>, against 24.3% for the best classical controller.
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/svvetal/f1tenth-residual-rl"><img src="https://raw.githubusercontent.com/svvetal/f1tenth-residual-rl/HEAD/docs/img/grip.gif" alt="Three simulated F1TENTH racing controllers compared on tyres with a grip limit"></a>
-<h3><a href="https://github.com/svvetal/f1tenth-residual-rl">Residual RL for F1TENTH racing</a></h3>
-A SAC policy that corrects Pure Pursuit, cutting simulated lap time by <b>16%</b>, with a predictive safety filter.
-<br><br>
+<h3><a href="https://github.com/svvetal/f1tenth-residual-rl">F1TENTH residual RL</a></h3>
 <a href="https://svvetal.github.io/f1tenth-residual-rl/">Project page</a>
+<br><br>
+A SAC policy that corrects Pure Pursuit, cutting simulated lap time by <b>16%</b>, with a predictive safety filter.
 </td>
 </tr>
 </table>
